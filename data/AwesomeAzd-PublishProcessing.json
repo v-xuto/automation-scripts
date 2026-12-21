@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "repoLink": "https://github.com/azure-samples/contoso-creative-writer",
+    "IssueLink": "https://github.com/Azure-Samples/contoso-creative-writer/issues/371",
+    "state": "blocked"
+  },
+  {
+    "id": 2,
+    "repoLink": "https://github.com/azure-samples/agent-openai-python-banking-assistant",
+    "IssueLink": "https://github.com/Azure-Samples/agent-openai-python-banking-assistant/issues/58",
+    "state": "blocked"
+  },
+  {
+    "id": 3,
+    "repoLink": "https://github.com/azure-samples/azure-search-openai-demo",
+    "state": "supported"
+  },
+  {
+    "id": 4,
+    "repoLink": "https://github.com/Azure-Samples/azure-search-openai-demo-csharp",
+    "state": "supported"
+  },
+  {
+    "id": 5,
+    "repoLink": "https://github.com/Azure-Samples/openai-chat-vision-quickstart",
+    "state": "supported"
+  },
+  {
+    "id": 6,
+    "repoLink": "https://github.com/azure-samples/agent-openai-java-banking-assistant",
+    "state": "supported"
+  },
+  {
+    "id": 7,
+    "repoLink": "https://github.com/Azure-Samples/azure-search-openai-demo-java",
+    "state": "supported"
+  },
+  {
+    "id": 8,
+    "repoLink": "https://github.com/azurecosmosdb/cosmosdb-nosql-copilot",
+    "state": "supported"
+  },
+  {
+    "id": 9,
+    "repoLink": "https://github.com/azure-samples/azure-openai-entity-extraction",
+    "state": "supported"
+  },
+  {
+    "id": 10,
+    "repoLink": "https://github.com/azure-samples/llama-index-javascript",
+    "state": "supported"
+  },
+  {
+    "id": 11,
+    "repoLink": "https://github.com/azure-samples/llama-index-python",
+    "state": "supported"
+  },
+  {
+    "id": 12,
+    "repoLink": "https://github.com/azure-samples/azure-search-openai-demo-purviewdatasecurity",
+    "state": "supported"
+  },
+  {
+    "id": 13,
+    "repoLink": "https://github.com/azure-samples/azure-openai-keyless-python",
+    "state": "supported"
+  },
+  {
+    "id": 14,
+    "repoLink": "https://github.com/azure-samples/azure-openai-keyless-go",
+    "state": "supported"
+  },
+  {
+    "id": 15,
+    "repoLink": "https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway",
+    "IssueLink": "https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway/issues/10",
+    "state": "rejected"
+  },
+  {
+    "id": 16,
+    "repoLink": "https://github.com/Azure-Samples/get-started-with-ai-agents",
+    "state": "rejected"
+  },
+  {
+    "id": 17,
+    "repoLink": "https://github.com/microsoft/multi-agent-custom-automation-engine-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator/issues/1047",
+    "state": "rejected"
+  },
+  {
+    "id": 18,
+    "repoLink": "https://github.com/microsoft/conversation-knowledge-mining-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/issues/970",
+    "state": "rejected"
+  },
+  {
+    "id": 19,
+    "repoLink": "https://github.com/microsoft/content-processing-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/content-processing-solution-accelerator/issues/630",
+    "state": "rejected"
+  },
+  {
+    "id": 20,
+    "repoLink": "https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator/issues/430",
+    "state": "rejected"
+  },
+  {
+    "id": 21,
+    "repoLink": "https://github.com/microsoft/microsoft-iq-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/microsoft-iq-solution-accelerator/issues/65",
+    "state": "rejected"
+  },
+  {
+    "id": 22,
+    "repoLink": "https://github.com/microsoft/unified-data-foundation-with-fabric-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/unified-data-foundation-with-fabric-solution-accelerator/issues/125",
+    "state": "rejected"
+  },
+  {
+    "id": 23,
+    "repoLink": "https://github.com/microsoft/customer-chatbot-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/customer-chatbot-solution-accelerator/issues/265",
+    "state": "rejected"
+  },
+  {
+    "id": 24,
+    "repoLink": "https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator/issues/90",
+    "state": "rejected"
+  },
+  {
+    "id": 25,
+    "repoLink": "https://github.com/azure-samples/serverless-chat-langchainjs-purview",
+    "IssueLink": "https://github.com/Azure-Samples/serverless-chat-langchainjs-purview/issues/3",
+    "state": "rejected"
+  }
+]

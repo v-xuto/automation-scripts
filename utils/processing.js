@@ -86,5 +86,6 @@ module.exports = {
     addRepositories,
     updateAutomaticStates,
     markPublished,
-    readProcessing
+    readProcessing,
+    normalizeRepo
 }

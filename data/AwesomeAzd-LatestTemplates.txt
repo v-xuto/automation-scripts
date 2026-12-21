@@ -31,8 +31,8 @@ https://github.com/Azure-Samples/llama-index-javascript
 https://github.com/Azure-Samples/azure-openai-chat-frontend
 https://github.com/Azure-Samples/msdocs-django-postgresql-sample-app
 https://github.com/Azure-Samples/cosmic-food-rag-app
-https://github.com/Azure-Samples/llama-index-python
 https://github.com/Azure-Samples/remote-mcp-functions-typescript
+https://github.com/Azure-Samples/llama-index-python
 https://github.com/Azure-Samples/msdocs-flask-postgresql-sample-app
 https://github.com/microsoft/unified-data-foundation-with-fabric-solution-accelerator
 https://github.com/microsoft/customer-chatbot-solution-accelerator

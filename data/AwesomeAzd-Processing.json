@@ -322,5 +322,77 @@
     "repoLink": "https://github.com/azure-samples/azure-openai-keyless-js",
     "IssueLink": "https://github.com/Azure-Samples/azure-openai-keyless-js/issues/19",
     "state": "no reply"
+  },
+  {
+    "id": 55,
+    "repoLink": "https://github.com/azure/agent-landing-zone",
+    "IssueLink": "https://github.com/azure/agent-landing-zone/issues/1083",
+    "state": "no reply"
+  },
+  {
+    "id": 56,
+    "repoLink": "https://github.com/azure-samples/cosmic-food-rag-app",
+    "IssueLink": "https://github.com/azure-samples/cosmic-food-rag-app/issues/359",
+    "state": "no reply"
+  },
+  {
+    "id": 57,
+    "repoLink": "https://github.com/azure-samples/get-started-with-ai-agents",
+    "IssueLink": "https://github.com/Azure-Samples/get-started-with-ai-agents/issues/209",
+    "state": "closed as completed"
+  },
+  {
+    "id": 58,
+    "repoLink": "https://github.com/microsoft/multi-agent-custom-automation-engine-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator/issues/1047",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 59,
+    "repoLink": "https://github.com/microsoft/conversation-knowledge-mining-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/issues/970",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 60,
+    "repoLink": "https://github.com/microsoft/content-processing-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/content-processing-solution-accelerator/issues/630",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 61,
+    "repoLink": "https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator/issues/430",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 62,
+    "repoLink": "https://github.com/microsoft/microsoft-iq-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/microsoft-iq-solution-accelerator/issues/65",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 63,
+    "repoLink": "https://github.com/microsoft/unified-data-foundation-with-fabric-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/unified-data-foundation-with-fabric-solution-accelerator/issues/125",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 64,
+    "repoLink": "https://github.com/microsoft/customer-chatbot-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/customer-chatbot-solution-accelerator/issues/265",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 65,
+    "repoLink": "https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator",
+    "IssueLink": "https://github.com/microsoft/real-time-intelligence-operations-solution-accelerator/issues/90",
+    "state": "closed as not planned"
+  },
+  {
+    "id": 66,
+    "repoLink": "https://github.com/azure-samples/serverless-chat-langchainjs-purview",
+    "IssueLink": "https://github.com/Azure-Samples/serverless-chat-langchainjs-purview/issues/3",
+    "state": "closed as not planned"
   }
 ]
