@@ -283,14 +283,44 @@
   },
   {
     "id": 48,
-    "repoLink": "https://github.com/Azure-Samples/expense-processor",
-    "IssueLink": "https://github.com/Azure-Samples/hosted-skills-expense-processor/issues/12",
-    "state": "closed as not planned"
+    "repoLink": "https://github.com/Azure-Samples/Microhack-Ask-Analyze-Act",
+    "IssueLink": "https://github.com/Azure-Samples/Microhack-Ask-Analyze-Act/issues/7",
+    "state": "no reply"
   },
   {
     "id": 49,
-    "repoLink": "https://github.com/Azure-Samples/Microhack-Ask-Analyze-Act",
-    "IssueLink": "https://github.com/Azure-Samples/Microhack-Ask-Analyze-Act/issues/7",
+    "repoLink": "https://github.com/azure-samples/serverless-chat-langchainjs",
+    "IssueLink": "https://github.com/Azure-Samples/serverless-chat-langchainjs/issues/131",
+    "state": "no reply"
+  },
+  {
+    "id": 50,
+    "repoLink": "https://github.com/azure-samples/rag-postgres-openai-python",
+    "IssueLink": "https://github.com/Azure-Samples/rag-postgres-openai-python/issues/358",
+    "state": "no reply"
+  },
+  {
+    "id": 51,
+    "repoLink": "https://github.com/azure-samples/openai-chat-app-quickstart",
+    "IssueLink": "https://github.com/Azure-Samples/openai-chat-app-quickstart/issues/384",
+    "state": "no reply"
+  },
+  {
+    "id": 52,
+    "repoLink": "https://github.com/azure-samples/azure-openai-assistant-javascript",
+    "IssueLink": "https://github.com/Azure-Samples/azure-openai-assistant-javascript/issues/46",
+    "state": "no reply"
+  },
+  {
+    "id": 53,
+    "repoLink": "https://github.com/azure-samples/openai-secure-ui-js",
+    "IssueLink": "https://github.com/Azure-Samples/openai-secure-ui-js/issues/28",
+    "state": "no reply"
+  },
+  {
+    "id": 54,
+    "repoLink": "https://github.com/azure-samples/azure-openai-keyless-js",
+    "IssueLink": "https://github.com/Azure-Samples/azure-openai-keyless-js/issues/19",
     "state": "no reply"
   }
 ]
